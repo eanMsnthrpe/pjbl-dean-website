@@ -1,0 +1,727 @@
+/* ===== Reset dan Variabel ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg:       #ffffff;
+  --teks:     #111827;
+  --teks2:    #6b7280;
+  --garis:    #e5e7eb;
+  --kartu:    #f9fafb;
+  --aksen:    #2563eb;
+  --hitam:    #111827;
+  --radius:   12px;
+  --font:     'Inter', sans-serif;
+}
+
+[data-theme="dark"] {
+  --bg:       #0f1115;
+  --teks:     #f9fafb;
+  --teks2:    #9ca3af;
+  --garis:    #2a2f3a;
+  --kartu:    #1a1d24;
+  --hitam:    #f3f4f6;
+}
+
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--teks);
+  line-height: 1.6;
+}
+
+a { text-decoration: none; color: inherit; }
+
+/* ===== Navbar ===== */
+.navbar {
+  border-bottom: 1px solid var(--garis);
+  padding: 18px 0;
+}
+
+.navbar-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.brand-logo {
+  width: 32px;
+  height: 32px;
+  background: var(--hitam);
+  color: #fff;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 32px;
+}
+
+.nav-link {
+  font-size: 14px;
+  color: var(--teks2);
+  padding-bottom: 6px;
+  border-bottom: 2px solid transparent;
+  transition: color .2s;
+}
+
+.nav-link.active {
+  color: var(--aksen);
+  border-bottom-color: var(--aksen);
+}
+
+.nav-link:hover { color: var(--teks); }
+
+/* ===== Tombol ===== */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: opacity .2s;
+}
+
+.btn:hover { opacity: .85; }
+
+.btn-dark {
+  background: var(--hitam);
+  color: #fff;
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--teks);
+  border: 1px solid var(--garis);
+}
+
+/* ===== Hero ===== */
+.hero {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 100px 40px;
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 80px;
+  align-items: center;
+}
+
+.badge {
+  display: inline-block;
+  background: var(--kartu);
+  border: 1px solid var(--garis);
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 13px;
+  color: var(--teks2);
+  margin-bottom: 32px;
+}
+
+.hero-title {
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin-bottom: 28px;
+}
+
+.hero-desc {
+  color: var(--teks2);
+  font-size: 15px;
+  max-width: 520px;
+  margin-bottom: 36px;
+  line-height: 1.7;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+}
+
+/* ===== Kartu Fokus ===== */
+.focus-card {
+  border: 1px solid var(--garis);
+  border-radius: var(--radius);
+  padding: 24px;
+  background: var(--bg);
+}
+
+.focus-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.focus-title {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.focus-icon {
+  color: var(--aksen);
+  font-size: 18px;
+}
+
+.focus-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--garis);
+  font-size: 14px;
+}
+
+.focus-row:last-child { border-bottom: none; }
+
+.focus-label { color: var(--teks2); }
+
+.focus-value { font-weight: 500; }
+
+.focus-link { color: var(--aksen); }
+
+/* ===== Divider ===== */
+.divider {
+  border: none;
+  border-top: 1px solid var(--garis);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ===== Proyek ===== */
+.projects {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 70px 40px;
+}
+
+.projects-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 32px;
+}
+
+.section-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.section-desc {
+  color: var(--teks2);
+  font-size: 14px;
+}
+
+.link-arrow {
+  color: var(--aksen);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.project-card {
+  border: 1px solid var(--garis);
+  border-radius: var(--radius);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow .2s;
+}
+
+.project-card:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,.06);
+}
+
+.project-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-bottom: 14px;
+}
+
+.project-tag {
+  color: var(--aksen);
+  font-weight: 500;
+}
+
+.project-year {
+  color: var(--teks2);
+}
+
+.project-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.project-desc {
+  color: var(--teks2);
+  font-size: 14px;
+  flex-grow: 1;
+  margin-bottom: 18px;
+}
+
+.project-link {
+  color: var(--aksen);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* ===== Footer ===== */
+.footer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 40px;
+  border-top: 1px solid var(--garis);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  color: var(--teks2);
+}
+
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.footer-left strong { color: var(--teks); }
+
+.footer-menu {
+  display: flex;
+  gap: 24px;
+}
+
+.footer-menu a:hover { color: var(--teks); }
+
+/* ===== Halaman Tentang ===== */
+.hero-about {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 70px 40px;
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  gap: 60px;
+  align-items: start;
+}
+
+.about-title {
+  font-size: 44px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 24px;
+  line-height: 1.15;
+}
+
+.about-desc {
+  color: var(--teks2);
+  font-size: 15px;
+  margin-bottom: 16px;
+  line-height: 1.7;
+}
+
+.principle-card {
+  border: 1px solid var(--garis);
+  border-radius: var(--radius);
+  padding: 28px;
+  background: var(--kartu);
+}
+
+.principle-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.principle-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.principle-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 14px;
+  color: var(--teks2);
+  line-height: 1.5;
+}
+
+.check-icon {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--aksen);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-size: 12px;
+  font-weight: 700;
+  margin-top: 1px;
+}
+
+/* ===== Keahlian Tabel ===== */
+.skills {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 70px 40px;
+}
+
+.skills .section-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.skills .section-desc {
+  color: var(--teks2);
+  font-size: 14px;
+  margin-bottom: 32px;
+  max-width: 640px;
+}
+
+.skills-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid var(--garis);
+  border-radius: var(--radius);
+  overflow: hidden;
+  font-size: 14px;
+}
+
+.skills-table thead {
+  background: var(--kartu);
+}
+
+.skills-table th {
+  text-align: left;
+  padding: 16px 20px;
+  font-weight: 600;
+  color: var(--teks);
+  border-bottom: 1px solid var(--garis);
+}
+
+.skills-table td {
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--garis);
+  color: var(--teks2);
+  vertical-align: top;
+}
+
+.skills-table td strong {
+  color: var(--teks);
+  font-weight: 600;
+}
+
+.skills-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.skills-table tbody tr:hover {
+  background: var(--kartu);
+}
+
+/* ===== Halaman Kontak ===== */
+.contact {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 70px 40px;
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.contact-title {
+  font-size: 44px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  margin-bottom: 16px;
+}
+
+.contact-desc {
+  color: var(--teks2);
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 32px;
+}
+
+.contact-card {
+  border: 1px solid var(--garis);
+  border-radius: var(--radius);
+  padding: 24px;
+  background: var(--kartu);
+}
+
+.contact-card-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.contact-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-list li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.contact-icon {
+  width: 20px;
+  height: 20px;
+  color: var(--aksen);
+  flex-shrink: 0;
+}
+
+.contact-label {
+  display: block;
+  font-size: 12px;
+  color: var(--teks2);
+  margin-bottom: 2px;
+}
+
+.contact-value {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--teks);
+}
+
+.contact-form-wrapper {
+  border: 1px solid var(--garis);
+  border-radius: var(--radius);
+  padding: 32px;
+  background: var(--bg);
+}
+
+.form-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.form-subtitle {
+  color: var(--teks2);
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.form-divider {
+  border: none;
+  border-top: 1px solid var(--garis);
+  margin-bottom: 24px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--teks);
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--garis);
+  border-radius: 8px;
+  font-family: var(--font);
+  font-size: 14px;
+  color: var(--teks);
+  background: var(--bg);
+  transition: border-color .2s;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #9ca3af;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--aksen);
+}
+
+.form-hint {
+  font-size: 12px;
+  color: var(--teks2);
+}
+
+.input-with-icon {
+  position: relative;
+}
+
+.input-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 16px;
+  height: 16px;
+  color: var(--teks2);
+  pointer-events: none;
+}
+
+.input-with-icon input {
+  padding-left: 38px;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--aksen);
+  color: #fff;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-family: var(--font);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity .2s;
+}
+
+.btn-primary:hover {
+  opacity: .9;
+}
+
+/* ===== Tombol Toggle Tema ===== */
+.theme-toggle {
+  background: transparent;
+  border: 1px solid var(--garis);
+  border-radius: 8px;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--teks);
+  margin-right: 16px;
+  transition: background .2s, color .2s;
+}
+
+.theme-toggle:hover {
+  background: var(--kartu);
+}
+
+.theme-toggle svg {
+  width: 18px;
+  height: 18px;
+}
+
+.icon-sun { display: none; }
+.icon-moon { display: block; }
+
+[data-theme="dark"] .icon-sun { display: block; }
+[data-theme="dark"] .icon-moon { display: none; }
+
+[data-theme="dark"] .btn-dark {
+  color: var(--bg);
+}
+
+[data-theme="dark"] .btn-outline {
+  border-color: var(--teks2);
+  color: var(--teks);
+}
+
+/* ===== HALAMAN 404 ===== */
+.error-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 120px 40px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+}
+
+.error-code {
+  font-size: 120px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--garis);
+  letter-spacing: -0.05em;
+  margin-bottom: 24px;
+}
+
+.error-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: var(--teks);
+}
+
+.error-desc {
+  color: var(--teks2);
+  font-size: 15px;
+  max-width: 480px;
+  margin-bottom: 32px;
+  line-height: 1.7;
+}

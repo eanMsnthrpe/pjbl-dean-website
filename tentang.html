@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tentang Saya</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-name">Dean Carlo A</span>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Beranda</a>
+        <a href="tentang.html" class="nav-link active">Tentang Saya</a>
+        <a href="kontak.html" class="nav-link">Kontak</a>
+      </nav>
+
+      <button id="themeToggle" class="theme-toggle" aria-label="Ganti Tema">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+
+      <a href="kontak.html" class="btn btn-dark">Hubungi Saya</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero Tentang -->
+
+    <section class="hero-about">
+      <div class="about-text">
+        <h1 class="about-title">Tentang Dean Carlo A</h1>
+        <p class="about-desc">
+          Saya pelajar kelas XI RPL yang mendalami perancangan antarmuka di Figma
+          serta penerapannya menjadi halaman web menggunakan HTML dan CSS
+          yang rapi dan responsif.
+        </p>
+        <p class="about-desc">
+          Setiap proyek dimulai dari penyusunan struktur informasi yang jelas,
+          pemilihan maksimal tiga warna utama agar nyaman dipandang, serta
+          pengujian tampilan di berbagai ukuran layar mulai dari ponsel hingga laptop.
+        </p>
+      </div>
+
+      <!-- Kartu Prinsip Perancangan -->
+
+      <aside class="principle-card">
+        <h2 class="principle-title">Prinsip Perancangan</h2>
+        <ul class="principle-list">
+          <li>
+            <span class="check-icon">✓</span>
+            <span>Hierarki tipografi jelas tanpa dekorasi berlebihan.</span>
+          </li>
+          <li>
+            <span class="check-icon">✓</span>
+            <span>Kontras warna tinggi demi kenyamanan membaca.</span>
+          </li>
+          <li>
+            <span class="check-icon">✓</span>
+            <span>Struktur HTML semantik dan CSS terpisah yang mudah dirawat.</span>
+          </li>
+          <li>
+            <span class="check-icon">✓</span>
+            <span>Tata letak responsif untuk ponsel, tablet, dan desktop.</span>
+          </li>
+        </ul>
+      </aside>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- Keahlian dan Alat Kerja -->
+
+    <section class="skills">
+      <h2 class="section-title">Keahlian & Alat Kerja</h2>
+      <p class="section-desc">
+        Ringkasan teknologi dan perangkat desain yang saya gunakan dalam
+        mengerjakan proyek web sekolah maupun latihan mandiri.
+      </p>
+
+      <table class="skills-table">
+        <thead>
+          <tr>
+            <th>Bidang</th>
+            <th>Teknologi / Alat</th>
+            <th>Fokus Penerapan</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Struktur Web</strong></td>
+            <td>HTML5 Semantik, Formulir, Tabel</td>
+            <td>Susunan header, nav, main, footer serta validasi input</td>
+          </tr>
+          <tr>
+            <td><strong>Tata Letak & Gaya</strong></td>
+            <td>CSS3, Flexbox, CSS Grid, Media Query</td>
+            <td>Konsistensi jarak dan tampilan rapi di HP, tablet, laptop</td>
+          </tr>
+          <tr>
+            <td><strong>Desain Antarmuka</strong></td>
+            <td>Figma, Wireframe, Komponen</td>
+            <td>Perancangan frame desktop, palet 3 warna, dan sistem font</td>
+          </tr>
+          <tr>
+            <td><strong>Publikasi</strong></td>
+            <td>Git, GitHub, GitHub Pages</td>
+            <td>Pengelolaan repositori, README.md, dan hosting statis</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <!-- Footer -->
+
+  <footer class="footer">
+    <div class="footer-left">
+      <strong>Dean Carlo A</strong>
+      <span>Portofolio Pemrograman Web & UI/UX · Kelas XI RPL</span>
+    </div>
+    <nav class="footer-menu">
+      <a href="index.html">Beranda</a>
+      <a href="tentang.html">Tentang Saya</a>
+      <a href="kontak.html">Kontak</a>
+    </nav>
+    <div class="footer-right">© 2026 Dean Carlo A</div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

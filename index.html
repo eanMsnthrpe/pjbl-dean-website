@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portofolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navbar -->
+
+  <header class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-name">Dean Carlo A</span>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link active">Beranda</a>
+        <a href="tentang.html" class="nav-link">Tentang Saya</a>
+        <a href="kontak.html" class="nav-link">Kontak</a>
+      </nav>
+
+      <button id="themeToggle" class="theme-toggle" aria-label="Ganti Tema">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+
+      <a href="kontak.html" class="btn btn-dark">Hubungi Saya</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+
+    <section class="hero">
+      <div class="hero-content">
+
+        <h1 class="hero-title">
+          Website yang bersih,<br />
+          terstruktur, dan<br />
+          mudah digunakan.
+        </h1>
+
+        <p class="hero-desc">
+          Halo, perkenalkan saya Dean Carlo A. Portofolio ini merangkum karya desain Figma
+          dan implementasi HTML & CSS yang berfokus pada keterbacaan, konsistensi tata letak,
+          dan pengalaman pengguna tanpa distraksi visual.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#proyek" class="btn btn-dark">Lihat Proyek ↓</a>
+          <a href="tentang.html" class="btn btn-outline">Tentang Saya</a>
+        </div>
+      </div>
+
+      <!-- Kartu Ringkasan Fokus -->
+
+      <aside class="focus-card">
+        <div class="focus-header">
+          <span class="focus-title">Ringkasan Fokus</span>
+          <span class="focus-icon">⚙</span>
+        </div>
+        <div class="focus-row">
+          <span class="focus-label">Proyek Web & UI</span>
+          <span class="focus-value">4 Karya</span>
+        </div>
+        <div class="focus-row">
+          <span class="focus-label">Alat Utama</span>
+          <span class="focus-value">Figma, HTML, CSS</span>
+        </div>
+        <div class="focus-row">
+          <span class="focus-label">Status</span>
+          <span class="focus-value focus-link">Terbuka untuk Kolaborasi</span>
+        </div>
+      </aside>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- Proyek Pilihan -->
+
+    <section class="projects" id="proyek">
+      <div class="projects-header">
+        <div>
+          <h2 class="section-title">Proyek Pilihan</h2>
+          <p class="section-desc">
+            Studi kasus perancangan wireframe di Figma hingga implementasi halaman web responsif.
+          </p>
+        </div>
+        <a href="tentang.html" class="link-arrow">Lihat daftar keahlian →</a>
+      </div>
+
+      <div class="projects-grid">
+        
+        <!-- Kartu 1 -->
+
+        <article class="project-card">
+          <div class="project-meta">
+            <span class="project-tag">UI/UX & HTML</span>
+            <span class="project-year">2026</span>
+          </div>
+          <h3 class="project-title">Katalog Perpustakaan Sekolah</h3>
+          <p class="project-desc">
+            Antarmuka pencarian buku dan status peminjaman siswa dengan struktur tabel
+            yang ringkas serta filter kategori.
+          </p>
+          <a href="tentang.html" class="project-link">Pelajari Detail ↗</a>
+        </article>
+
+        <!-- Kartu 2 -->
+
+        <article class="project-card">
+          <div class="project-meta">
+            <span class="project-tag">Figma & CSS Grid</span>
+            <span class="project-year">2026</span>
+          </div>
+          <h3 class="project-title">Portal Jadwal Kelas XI</h3>
+          <p class="project-desc">
+            Halaman informasi jadwal pelajaran dan agenda tugas mingguan yang mudah
+            dibaca di layar ponsel maupun laptop.
+          </p>
+          <a href="tentang.html" class="project-link">Pelajari Detail ↗</a>
+        </article>
+
+        <!-- Kartu 3 -->
+
+        <article class="project-card">
+          <div class="project-meta">
+            <span class="project-tag">Sistem Desain</span>
+            <span class="project-year">2026</span>
+          </div>
+          <h3 class="project-title">Formulir Pendaftaran Ekskul</h3>
+          <p class="project-desc">
+            Alur pendaftaran kegiatan ekstrakurikuler dengan validasi input HTML5 dan pesan
+            umpan balik yang jelas.
+          </p>
+          <a href="kontak.html" class="project-link">Diskusikan Proyek ↗</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+
+  <footer class="footer">
+    <div class="footer-left">
+      <strong>Dean Carlo A</strong>
+      <span>Portofolio Pemrograman Web & UI/UX · Kelas XI RPL</span>
+    </div>
+    <nav class="footer-menu">
+      <a href="index.html">Beranda</a>
+      <a href="tentang.html">Tentang Saya</a>
+      <a href="kontak.html">Kontak</a>
+    </nav>
+    <div class="footer-right">© 2026 Dean Carlo A</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

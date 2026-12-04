@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontak</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navbar -->
+
+  <header class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-name">Dean Carlo A</span>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Beranda</a>
+        <a href="tentang.html" class="nav-link">Tentang Saya</a>
+        <a href="kontak.html" class="nav-link active">Kontak</a>
+      </nav>
+
+        <button id="themeToggle" class="theme-toggle" aria-label="Ganti Tema">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+
+      <a href="kontak.html" class="btn btn-dark">Hubungi Saya</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact">
+
+      <!-- Kolom Kiri: Info Kontak -->
+
+      <div class="contact-info">
+        <h1 class="contact-title">Hubungi Saya</h1>
+        <p class="contact-desc">
+          Silakan kirim pesan untuk diskusi proyek web, masukan desain UI/UX,
+          atau kolaborasi tugas sekolah.
+        </p>
+
+        <div class="contact-card">
+          <h2 class="contact-card-title">Saluran Langsung</h2>
+          <ul class="contact-list">
+            <li>
+              <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg>
+              <div>
+                <span class="contact-label">Email</span>
+                <span class="contact-value">deancarlo33@gmail.com</span>
+              </div>
+            </li>
+            <li>
+              <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              <div>
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">github.com/deancarlo33-ops</span>
+              </div>
+            </li>
+            <li>
+              <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.1 2.7 3 6 3s6-1.9 6-3v-5"/></svg>
+              <div>
+                <span class="contact-label">Kelas</span>
+                <span class="contact-value">XI RPL · Pemrograman Web & UI/UX</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Kolom Kanan: Form -->
+
+      <div class="contact-form-wrapper">
+        <h2 class="form-title">Kirim Pesan</h2>
+        <p class="form-subtitle">Lengkapi kolom di bawah ini dengan data yang valid.</p>
+        <hr class="form-divider" />
+
+        <form class="contact-form" action="kirim.php" method="post">
+          
+          <!-- Baris 1: Nama + Email -->
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nama" class="form-label">Nama Lengkap</label>
+              <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required />
+              <span class="form-hint">Wajib diisi</span>
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label">Alamat Email</label>
+              <div class="input-with-icon">
+                <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg>
+                <input type="email" id="email" name="email" placeholder="nama@sekolah.sch.id" required />
+              </div>
+              <span class="form-hint">Format email aktif</span>
+            </div>
+          </div>
+
+          <!-- Baris 2: Subjek -->
+
+          <div class="form-group">
+            <label for="subjek" class="form-label">Subjek</label>
+            <input type="text" id="subjek" name="subjek" placeholder="Misal: Masukan Desain Portofolio" required />
+            <span class="form-hint">Topik singkat pesan</span>
+          </div>
+
+          <!-- Baris 3: Pesan -->
+
+          <div class="form-group">
+            <label for="pesan" class="form-label">Pesan</label>
+            <textarea id="pesan" name="pesan" rows="5" placeholder="Tuliskan pesan atau pertanyaan Anda di sini..." required></textarea>
+          </div>
+
+          <!-- Tombol Submit -->
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">
+              Kirim Pesan
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-left">
+      <strong>Dean Carlo A</strong>
+      <span>Portofolio Pemrograman Web & UI/UX · Kelas XI RPL</span>
+    </div>
+    <nav class="footer-menu">
+      <a href="index.html">Beranda</a>
+      <a href="tentang.html">Tentang Saya</a>
+      <a href="kontak.html">Kontak</a>
+    </nav>
+    <div class="footer-right">© 2026 Dean Carlo A</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
